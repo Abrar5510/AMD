@@ -1,5 +1,7 @@
 # Ghost Expert
 
+![Ghost Expert cover: the coach view stopping a skipped safety step](submission/cover.png)
+
 An experienced technician films a job once. Ghost Expert turns the video into checked steps, then watches a trainee through a camera, coaches them out loud, and stops them if they skip a safety step.
 
 Built in October 2026 for the AMD Developer Hackathon: Act III. It runs Gemma 3 vision, SigLIP, Whisper and Kokoro on one AMD Instinct GPU through ROCm.
