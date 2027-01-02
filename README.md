@@ -14,4 +14,5 @@ Built in October 2026 for the AMD Developer Hackathon: Act III. It runs Gemma 3 
 |---|---|
 | [`ghost-expert/`](ghost-expert/) | The app: FastAPI server, web pages, tests and evaluation scripts |
 | [`submission/`](submission/) | Demo video, cover and slides |
+| [`videos/ghost-expert-demo/`](videos/ghost-expert-demo/) | Source of the demo film: script, scenes, voice and render |
 | [`docs/`](docs/) | Hackathon brief, idea notes and plans. These are working notes, not descriptions of the product |
